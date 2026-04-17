@@ -1,0 +1,54 @@
+{
+  "best_model": "Logistic Regression",
+  "trained_at": "2026-04-01T20:39:45.163091",
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.6671,
+      "precision": 0.3478,
+      "recall": 0.7247,
+      "f1_score": 0.4701,
+      "confusion_matrix": [
+        [
+          732,
+          390
+        ],
+        [
+          79,
+          208
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.748,
+      "precision": 0.4056,
+      "recall": 0.5087,
+      "f1_score": 0.4513,
+      "confusion_matrix": [
+        [
+          908,
+          214
+        ],
+        [
+          141,
+          146
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.7083,
+      "precision": 0.3517,
+      "recall": 0.5122,
+      "f1_score": 0.417,
+      "confusion_matrix": [
+        [
+          851,
+          271
+        ],
+        [
+          140,
+          147
+        ]
+      ]
+    }
+  }
+}

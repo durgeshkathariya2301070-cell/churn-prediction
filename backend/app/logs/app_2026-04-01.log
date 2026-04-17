@@ -1,0 +1,870 @@
+2026-04-01 20:36:42 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-01 20:36:42 | INFO     | churn_platform | ✅ Database initialized
+2026-04-01 20:39:57 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-01 20:39:57 | INFO     | churn_platform | ✅ Database initialized
+2026-04-01 20:40:41 | DEBUG    | churn_platform | OPTIONS /api/auth/login — 0.0004s
+2026-04-01 20:40:41 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:40:41 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:40:41 | DEBUG    | churn_platform | POST /api/auth/login — 0.0381s
+2026-04-01 20:40:59 | DEBUG    | churn_platform | OPTIONS /api/auth/register — 0.0013s
+2026-04-01 20:40:59 | INFO     | churn_platform | Registration attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:40:59 | ERROR    | churn_platform | Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+Traceback (most recent call last):
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\main.py", line 57, in add_process_time
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\routes\auth_routes.py", line 51, in register
+    hashed_password=hash_password(user_data.password)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\auth.py", line 30, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-04-01 20:41:04 | INFO     | churn_platform | Registration attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:41:05 | ERROR    | churn_platform | Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+Traceback (most recent call last):
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\main.py", line 57, in add_process_time
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\routes\auth_routes.py", line 51, in register
+    hashed_password=hash_password(user_data.password)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\auth.py", line 30, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-04-01 20:41:06 | INFO     | churn_platform | Registration attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:41:06 | ERROR    | churn_platform | Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+Traceback (most recent call last):
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\main.py", line 57, in add_process_time
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\routes\auth_routes.py", line 51, in register
+    hashed_password=hash_password(user_data.password)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\auth.py", line 30, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-04-01 20:41:28 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:41:28 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:41:28 | DEBUG    | churn_platform | POST /api/auth/login — 0.0113s
+2026-04-01 20:42:24 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:42:24 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:42:24 | DEBUG    | churn_platform | POST /api/auth/login — 0.0085s
+2026-04-01 20:42:45 | INFO     | churn_platform | Registration attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:42:45 | ERROR    | churn_platform | Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+Traceback (most recent call last):
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\main.py", line 57, in add_process_time
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\routes\auth_routes.py", line 51, in register
+    hashed_password=hash_password(user_data.password)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\auth.py", line 30, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-04-01 20:43:03 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:43:03 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:43:03 | DEBUG    | churn_platform | POST /api/auth/login — 0.0090s
+2026-04-01 20:43:04 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:43:04 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:43:04 | DEBUG    | churn_platform | POST /api/auth/login — 0.0091s
+2026-04-01 20:43:04 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:43:04 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 20:43:04 | DEBUG    | churn_platform | POST /api/auth/login — 0.0090s
+2026-04-01 20:43:32 | INFO     | churn_platform | Registration attempt for username: qqqqqq
+2026-04-01 20:43:32 | ERROR    | churn_platform | Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+Traceback (most recent call last):
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\main.py", line 57, in add_process_time
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\fastapi\routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\routes\auth_routes.py", line 51, in register
+    hashed_password=hash_password(user_data.password)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\app\auth.py", line 30, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\durge\OneDrive\Desktop\Churn Prediction Platform\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-04-01 20:43:53 | DEBUG    | churn_platform | GET / — 0.0016s
+2026-04-01 20:43:54 | DEBUG    | churn_platform | GET /favicon.ico — 0.0006s
+2026-04-01 20:45:38 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-01 20:45:38 | INFO     | churn_platform | ✅ Database initialized
+2026-04-01 20:46:23 | INFO     | churn_platform | Registration attempt for username: qqqqqq
+2026-04-01 20:46:23 | INFO     | churn_platform | User registered successfully: qqqqqq
+2026-04-01 20:46:23 | DEBUG    | churn_platform | POST /api/auth/register — 0.3842s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0026s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0040s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0007s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0026s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | GET /api/metrics — 0.0318s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0567s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | GET /api/metrics — 0.0051s
+2026-04-01 20:46:24 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0164s
+2026-04-01 20:46:33 | DEBUG    | churn_platform | GET /api/metrics — 0.0031s
+2026-04-01 20:46:33 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0113s
+2026-04-01 20:46:33 | DEBUG    | churn_platform | GET /api/metrics — 0.0047s
+2026-04-01 20:46:33 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0049s
+2026-04-01 20:46:44 | DEBUG    | churn_platform | OPTIONS /api/predict/ — 0.0004s
+2026-04-01 20:46:44 | INFO     | churn_platform | Prediction request received
+2026-04-01 20:46:44 | DEBUG    | churn_platform | POST /api/predict/ — 0.0074s
+2026-04-01 20:46:52 | DEBUG    | churn_platform | OPTIONS /api/predict/history — 0.0005s
+2026-04-01 20:46:52 | DEBUG    | churn_platform | OPTIONS /api/predict/history — 0.0003s
+2026-04-01 20:46:52 | DEBUG    | churn_platform | GET /api/predict/history — 0.0068s
+2026-04-01 20:46:52 | DEBUG    | churn_platform | GET /api/predict/history — 0.0040s
+2026-04-01 20:46:53 | DEBUG    | churn_platform | GET /api/metrics — 0.0011s
+2026-04-01 20:46:53 | DEBUG    | churn_platform | GET /api/metrics — 0.0012s
+2026-04-01 20:46:58 | DEBUG    | churn_platform | OPTIONS /api/train — 0.0005s
+2026-04-01 20:46:58 | INFO     | churn_platform | Model retraining initiated
+2026-04-01 20:46:58 | ERROR    | churn_platform | Training error: No module named 'train'
+2026-04-01 20:46:58 | DEBUG    | churn_platform | POST /api/train — 0.0056s
+2026-04-01 20:46:59 | INFO     | churn_platform | Model retraining initiated
+2026-04-01 20:46:59 | ERROR    | churn_platform | Training error: No module named 'train'
+2026-04-01 20:46:59 | DEBUG    | churn_platform | POST /api/train — 0.0027s
+2026-04-01 20:47:00 | INFO     | churn_platform | Model retraining initiated
+2026-04-01 20:47:00 | ERROR    | churn_platform | Training error: No module named 'train'
+2026-04-01 20:47:00 | DEBUG    | churn_platform | POST /api/train — 0.0027s
+2026-04-01 20:47:00 | INFO     | churn_platform | Model retraining initiated
+2026-04-01 20:47:00 | ERROR    | churn_platform | Training error: No module named 'train'
+2026-04-01 20:47:00 | DEBUG    | churn_platform | POST /api/train — 0.0029s
+2026-04-01 20:47:00 | INFO     | churn_platform | Model retraining initiated
+2026-04-01 20:47:00 | ERROR    | churn_platform | Training error: No module named 'train'
+2026-04-01 20:47:00 | DEBUG    | churn_platform | POST /api/train — 0.0035s
+2026-04-01 20:51:10 | DEBUG    | churn_platform | GET /api/metrics — 0.0038s
+2026-04-01 20:51:11 | DEBUG    | churn_platform | GET /api/metrics — 0.0028s
+2026-04-01 20:51:11 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0175s
+2026-04-01 20:51:11 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0093s
+2026-04-01 20:51:17 | INFO     | churn_platform | Prediction request received
+2026-04-01 20:51:17 | DEBUG    | churn_platform | POST /api/predict/ — 0.0036s
+2026-04-01 20:51:30 | INFO     | churn_platform | Prediction request received
+2026-04-01 20:51:30 | DEBUG    | churn_platform | POST /api/predict/ — 0.0039s
+2026-04-01 20:52:19 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-01 20:52:19 | INFO     | churn_platform | ✅ Database initialized
+2026-04-01 20:52:32 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-01 20:52:32 | INFO     | churn_platform | ✅ Database initialized
+2026-04-01 20:52:49 | INFO     | churn_platform | Prediction request received
+2026-04-01 20:52:53 | INFO     | churn_platform | Model loaded: Logistic Regression
+2026-04-01 20:52:54 | INFO     | churn_platform | Prediction: Churn (confidence: 0.8693)
+2026-04-01 20:52:54 | DEBUG    | churn_platform | POST /api/predict/ — 4.2956s
+2026-04-01 20:54:00 | INFO     | churn_platform | Prediction request received
+2026-04-01 20:54:00 | INFO     | churn_platform | Prediction: Not Churn (confidence: 0.1213)
+2026-04-01 20:54:00 | DEBUG    | churn_platform | POST /api/predict/ — 0.0526s
+2026-04-01 20:54:05 | DEBUG    | churn_platform | GET /api/predict/history — 0.0123s
+2026-04-01 20:54:05 | DEBUG    | churn_platform | GET /api/predict/history — 0.0059s
+2026-04-01 20:54:08 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 20:54:08 | DEBUG    | churn_platform | GET /api/metrics — 0.0228s
+2026-04-01 20:54:08 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0323s
+2026-04-01 20:54:09 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 20:54:09 | DEBUG    | churn_platform | GET /api/metrics — 0.0105s
+2026-04-01 20:54:09 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0106s
+2026-04-01 20:55:20 | INFO     | churn_platform | Prediction request received
+2026-04-01 20:55:20 | INFO     | churn_platform | Prediction: Churn (confidence: 0.9367)
+2026-04-01 20:55:20 | DEBUG    | churn_platform | POST /api/predict/ — 0.0429s
+2026-04-01 20:55:23 | DEBUG    | churn_platform | GET /api/predict/history — 0.0051s
+2026-04-01 20:55:23 | DEBUG    | churn_platform | GET /api/predict/history — 0.0042s
+2026-04-01 20:55:30 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 20:55:30 | DEBUG    | churn_platform | GET /api/metrics — 0.0024s
+2026-04-01 20:55:30 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 20:55:30 | DEBUG    | churn_platform | GET /api/metrics — 0.0042s
+2026-04-01 20:56:36 | DEBUG    | churn_platform | GET /api/predict/history — 0.0058s
+2026-04-01 20:56:36 | DEBUG    | churn_platform | GET /api/predict/history — 0.0054s
+2026-04-01 20:56:39 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0004s
+2026-04-01 20:56:39 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0005s
+2026-04-01 20:56:39 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0008s
+2026-04-01 20:56:39 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0032s
+2026-04-01 20:56:39 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 20:56:39 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0111s
+2026-04-01 20:56:39 | DEBUG    | churn_platform | GET /api/metrics — 0.0114s
+2026-04-01 20:56:39 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 20:56:39 | DEBUG    | churn_platform | GET /api/metrics — 0.0054s
+2026-04-01 20:56:39 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0084s
+2026-04-01 21:00:37 | DEBUG    | churn_platform | GET / — 0.0042s
+2026-04-01 21:05:44 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:05:44 | DEBUG    | churn_platform | GET /api/metrics — 0.0070s
+2026-04-01 21:05:44 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0133s
+2026-04-01 21:05:44 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:05:44 | DEBUG    | churn_platform | GET /api/metrics — 0.0063s
+2026-04-01 21:05:44 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0077s
+2026-04-01 21:09:19 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0067s
+2026-04-01 21:09:19 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0073s
+2026-04-01 21:09:19 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0106s
+2026-04-01 21:09:19 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0142s
+2026-04-01 21:09:19 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:19 | DEBUG    | churn_platform | GET /api/metrics — 0.0252s
+2026-04-01 21:09:19 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0308s
+2026-04-01 21:09:19 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:19 | DEBUG    | churn_platform | GET /api/metrics — 0.0254s
+2026-04-01 21:09:19 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0249s
+2026-04-01 21:09:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0167s
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0256s
+2026-04-01 21:09:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0197s
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0216s
+2026-04-01 21:09:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0314s
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0495s
+2026-04-01 21:09:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0124s
+2026-04-01 21:09:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0597s
+2026-04-01 21:09:37 | DEBUG    | churn_platform | OPTIONS /api/predict/ — 0.0018s
+2026-04-01 21:09:37 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:09:37 | INFO     | churn_platform | Prediction: Not Churn (confidence: 0.0000)
+2026-04-01 21:09:37 | DEBUG    | churn_platform | POST /api/predict/ — 0.2534s
+2026-04-01 21:09:54 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0080s
+2026-04-01 21:09:54 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:54 | DEBUG    | churn_platform | GET /api/metrics — 0.0037s
+2026-04-01 21:09:54 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0077s
+2026-04-01 21:09:54 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:09:54 | DEBUG    | churn_platform | GET /api/metrics — 0.0059s
+2026-04-01 21:19:20 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0036s
+2026-04-01 21:19:20 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0043s
+2026-04-01 21:19:20 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0077s
+2026-04-01 21:19:20 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0108s
+2026-04-01 21:19:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:19:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0165s
+2026-04-01 21:19:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0284s
+2026-04-01 21:19:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:19:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0177s
+2026-04-01 21:19:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0203s
+2026-04-01 21:19:23 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-01 21:19:23 | INFO     | churn_platform | ✅ Database initialized
+2026-04-01 21:20:14 | DEBUG    | churn_platform | OPTIONS /api/auth/login — 0.0004s
+2026-04-01 21:20:14 | INFO     | churn_platform | Login attempt for username: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 21:20:14 | WARNING  | churn_platform | Failed login attempt for: durgeshkathariya.2301070@srec.ac.in
+2026-04-01 21:20:14 | DEBUG    | churn_platform | POST /api/auth/login — 0.0191s
+2026-04-01 21:20:34 | DEBUG    | churn_platform | OPTIONS /api/auth/register — 0.0009s
+2026-04-01 21:20:34 | INFO     | churn_platform | Registration attempt for username: qqqqqq
+2026-04-01 21:20:34 | DEBUG    | churn_platform | POST /api/auth/register — 0.0293s
+2026-04-01 21:20:51 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:51 | DEBUG    | churn_platform | POST /api/auth/register — 0.0147s
+2026-04-01 21:20:53 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:53 | DEBUG    | churn_platform | POST /api/auth/register — 0.0122s
+2026-04-01 21:20:53 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:53 | DEBUG    | churn_platform | POST /api/auth/register — 0.0156s
+2026-04-01 21:20:53 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:53 | DEBUG    | churn_platform | POST /api/auth/register — 0.0179s
+2026-04-01 21:20:54 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:54 | DEBUG    | churn_platform | POST /api/auth/register — 0.0161s
+2026-04-01 21:20:54 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:54 | DEBUG    | churn_platform | POST /api/auth/register — 0.0110s
+2026-04-01 21:20:54 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:54 | DEBUG    | churn_platform | POST /api/auth/register — 0.0095s
+2026-04-01 21:20:54 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:20:54 | DEBUG    | churn_platform | POST /api/auth/register — 0.0145s
+2026-04-01 21:21:00 | INFO     | churn_platform | Registration attempt for username: pppp
+2026-04-01 21:21:01 | INFO     | churn_platform | User registered successfully: pppp
+2026-04-01 21:21:01 | DEBUG    | churn_platform | POST /api/auth/register — 0.5876s
+2026-04-01 21:21:01 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0019s
+2026-04-01 21:21:01 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0007s
+2026-04-01 21:21:01 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0019s
+2026-04-01 21:21:01 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0008s
+2026-04-01 21:21:01 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0216s
+2026-04-01 21:21:01 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:01 | DEBUG    | churn_platform | GET /api/metrics — 0.0225s
+2026-04-01 21:21:01 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0183s
+2026-04-01 21:21:01 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:01 | DEBUG    | churn_platform | GET /api/metrics — 0.0044s
+2026-04-01 21:21:19 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:19 | DEBUG    | churn_platform | GET /api/metrics — 0.0115s
+2026-04-01 21:21:19 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0164s
+2026-04-01 21:21:19 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:19 | DEBUG    | churn_platform | GET /api/metrics — 0.0136s
+2026-04-01 21:21:19 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0130s
+2026-04-01 21:21:19 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:19 | DEBUG    | churn_platform | GET /api/metrics — 0.0102s
+2026-04-01 21:21:19 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0164s
+2026-04-01 21:21:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0103s
+2026-04-01 21:21:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0162s
+2026-04-01 21:21:20 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:21:20 | DEBUG    | churn_platform | GET /api/metrics — 0.0151s
+2026-04-01 21:21:20 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0145s
+2026-04-01 21:27:04 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0035s
+2026-04-01 21:27:04 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0042s
+2026-04-01 21:27:04 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0044s
+2026-04-01 21:27:04 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0057s
+2026-04-01 21:27:04 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:27:04 | DEBUG    | churn_platform | GET /api/metrics — 0.0386s
+2026-04-01 21:27:04 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:27:04 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0582s
+2026-04-01 21:27:04 | DEBUG    | churn_platform | GET /api/metrics — 0.0122s
+2026-04-01 21:27:04 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0176s
+2026-04-01 21:27:09 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:27:09 | DEBUG    | churn_platform | GET /api/metrics — 0.0099s
+2026-04-01 21:27:09 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:27:09 | DEBUG    | churn_platform | GET /api/metrics — 0.0366s
+2026-04-01 21:27:11 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:27:11 | DEBUG    | churn_platform | GET /api/metrics — 0.0140s
+2026-04-01 21:27:11 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0243s
+2026-04-01 21:27:11 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-01 21:27:11 | DEBUG    | churn_platform | GET /api/metrics — 0.0061s
+2026-04-01 21:27:11 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0125s
+2026-04-01 21:27:32 | DEBUG    | churn_platform | OPTIONS /api/predict/ — 0.0006s
+2026-04-01 21:27:32 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:27:53 | INFO     | churn_platform | Model loaded: Logistic Regression
+2026-04-01 21:27:54 | INFO     | churn_platform | Prediction: Churn (confidence: 0.8693)
+2026-04-01 21:27:54 | DEBUG    | churn_platform | POST /api/predict/ — 21.3510s
+2026-04-01 21:28:04 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:04 | INFO     | churn_platform | Prediction: Churn (confidence: 0.9977)
+2026-04-01 21:28:04 | DEBUG    | churn_platform | POST /api/predict/ — 0.0658s
+2026-04-01 21:28:09 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:09 | INFO     | churn_platform | Prediction: Churn (confidence: 1.0000)
+2026-04-01 21:28:09 | DEBUG    | churn_platform | POST /api/predict/ — 0.0719s
+2026-04-01 21:28:19 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:19 | INFO     | churn_platform | Prediction: Churn (confidence: 1.0000)
+2026-04-01 21:28:19 | DEBUG    | churn_platform | POST /api/predict/ — 0.0553s
+2026-04-01 21:28:27 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:27 | INFO     | churn_platform | Prediction: Churn (confidence: 1.0000)
+2026-04-01 21:28:27 | DEBUG    | churn_platform | POST /api/predict/ — 0.0589s
+2026-04-01 21:28:37 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:37 | INFO     | churn_platform | Prediction: Churn (confidence: 1.0000)
+2026-04-01 21:28:37 | DEBUG    | churn_platform | POST /api/predict/ — 0.0561s
+2026-04-01 21:28:44 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:44 | INFO     | churn_platform | Prediction: Churn (confidence: 1.0000)
+2026-04-01 21:28:44 | DEBUG    | churn_platform | POST /api/predict/ — 0.0662s
+2026-04-01 21:28:58 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:28:58 | INFO     | churn_platform | Prediction: Churn (confidence: 1.0000)
+2026-04-01 21:28:58 | DEBUG    | churn_platform | POST /api/predict/ — 0.0710s
+2026-04-01 21:29:06 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:29:06 | INFO     | churn_platform | Prediction: Churn (confidence: 0.9977)
+2026-04-01 21:29:06 | DEBUG    | churn_platform | POST /api/predict/ — 0.0889s
+2026-04-01 21:32:54 | INFO     | churn_platform | Prediction request received
+2026-04-01 21:32:54 | INFO     | churn_platform | Prediction: Not Churn (confidence: 0.0211)
+2026-04-01 21:32:54 | DEBUG    | churn_platform | POST /api/predict/ — 0.0660s

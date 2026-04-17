@@ -1,0 +1,232 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Metrics Page Styles
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.metrics-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.metrics-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* ── Best Model Banner ── */
+.metrics-best {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, rgba(34,197,94,0.1) 0%, rgba(6,182,212,0.06) 100%);
+  border-color: rgba(34,197,94,0.2);
+}
+.metrics-best:hover {
+  transform: none;
+}
+
+.metrics-best__icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #22c55e, #06b6d4);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.metrics-best__info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.metrics-best__info p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* ── Radar Chart ── */
+.metrics-radar {
+  padding: 24px;
+}
+.metrics-radar:hover {
+  transform: none;
+}
+
+/* ── Model Cards Grid ── */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.metrics-model-card {
+  padding: 24px;
+  position: relative;
+}
+.metrics-model-card:hover {
+  transform: none;
+}
+
+.metrics-model-card--best {
+  border-color: rgba(34,197,94,0.3);
+  background: linear-gradient(135deg, rgba(34,197,94,0.05) 0%, transparent 100%);
+}
+
+.metrics-model-card__crown {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--warning-400);
+}
+
+.metrics-model-card__name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+/* ── Metric Bars ── */
+.metrics-model-card__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.metrics-stat {
+  display: grid;
+  grid-template-columns: 70px 1fr 50px;
+  align-items: center;
+  gap: 10px;
+}
+
+.metrics-stat__label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.metrics-stat__bar-wrapper {
+  width: 100%;
+  height: 8px;
+  background: var(--bg-input);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.metrics-stat__bar {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.metrics-stat__value {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: right;
+}
+
+/* ── Confusion Matrix ── */
+.metrics-confusion {
+  border-top: 1px solid var(--border-color);
+  padding-top: 18px;
+}
+
+.metrics-confusion h4 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.metrics-confusion__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  max-width: 200px;
+}
+
+.metrics-confusion__cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  gap: 2px;
+}
+
+.metrics-confusion__label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metrics-confusion__val {
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.metrics-confusion__cell--tn {
+  background: rgba(34,197,94,0.1);
+  color: var(--success-400);
+}
+.metrics-confusion__cell--tp {
+  background: rgba(34,197,94,0.1);
+  color: var(--success-400);
+}
+.metrics-confusion__cell--fp {
+  background: rgba(239,68,68,0.1);
+  color: var(--danger-400);
+}
+.metrics-confusion__cell--fn {
+  background: rgba(239,68,68,0.1);
+  color: var(--danger-400);
+}
+
+/* ── Empty State ── */
+.metrics-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px;
+  gap: 12px;
+  text-align: center;
+}
+.metrics-empty:hover {
+  transform: none;
+}
+.metrics-empty h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.metrics-empty p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  max-width: 400px;
+}
+
+@media (max-width: 600px) {
+  .metrics-header {
+    flex-direction: column;
+  }
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

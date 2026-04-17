@@ -1,0 +1,61 @@
+2026-04-02 14:06:45 | INFO     | churn_platform | 🚀 Starting Churn Prediction Platform API...
+2026-04-02 14:06:45 | INFO     | churn_platform | ✅ Database initialized
+2026-04-02 14:07:30 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0042s
+2026-04-02 14:07:30 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0057s
+2026-04-02 14:07:30 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0063s
+2026-04-02 14:07:30 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0091s
+2026-04-02 14:07:30 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:07:30 | DEBUG    | churn_platform | GET /api/metrics — 0.0560s
+2026-04-02 14:07:30 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0610s
+2026-04-02 14:07:30 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:07:30 | DEBUG    | churn_platform | GET /api/metrics — 0.0135s
+2026-04-02 14:07:30 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0160s
+2026-04-02 14:07:43 | DEBUG    | churn_platform | OPTIONS /api/predict/ — 0.0002s
+2026-04-02 14:07:43 | INFO     | churn_platform | Prediction request received
+2026-04-02 14:08:00 | INFO     | churn_platform | Model loaded: Logistic Regression
+2026-04-02 14:08:00 | INFO     | churn_platform | Prediction: Churn (confidence: 0.8693)
+2026-04-02 14:08:00 | DEBUG    | churn_platform | POST /api/predict/ — 16.4091s
+2026-04-02 14:08:05 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:08:05 | DEBUG    | churn_platform | GET /api/metrics — 0.0032s
+2026-04-02 14:08:05 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:08:05 | DEBUG    | churn_platform | GET /api/metrics — 0.0041s
+2026-04-02 14:08:14 | DEBUG    | churn_platform | OPTIONS /api/predict/history — 0.0015s
+2026-04-02 14:08:14 | DEBUG    | churn_platform | OPTIONS /api/predict/history — 0.0025s
+2026-04-02 14:08:15 | DEBUG    | churn_platform | GET /api/predict/history — 0.0078s
+2026-04-02 14:08:15 | DEBUG    | churn_platform | GET /api/predict/history — 0.0050s
+2026-04-02 14:43:37 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0036s
+2026-04-02 14:43:37 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0058s
+2026-04-02 14:43:37 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0082s
+2026-04-02 14:43:37 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0092s
+2026-04-02 14:43:37 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:43:37 | DEBUG    | churn_platform | GET /api/metrics — 0.0161s
+2026-04-02 14:43:37 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0262s
+2026-04-02 14:43:37 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:43:37 | DEBUG    | churn_platform | GET /api/metrics — 0.0120s
+2026-04-02 14:43:37 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0156s
+2026-04-02 14:44:28 | DEBUG    | churn_platform | OPTIONS /api/predict/history — 0.0006s
+2026-04-02 14:44:28 | DEBUG    | churn_platform | OPTIONS /api/predict/history — 0.0017s
+2026-04-02 14:44:28 | DEBUG    | churn_platform | GET /api/predict/history — 0.0069s
+2026-04-02 14:44:28 | DEBUG    | churn_platform | GET /api/predict/history — 0.0063s
+2026-04-02 14:44:37 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:44:37 | DEBUG    | churn_platform | GET /api/metrics — 0.0067s
+2026-04-02 14:44:37 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 14:44:37 | DEBUG    | churn_platform | GET /api/metrics — 0.0076s
+2026-04-02 14:46:46 | DEBUG    | churn_platform | OPTIONS /api/predict/ — 0.0007s
+2026-04-02 14:46:46 | INFO     | churn_platform | Prediction request received
+2026-04-02 14:46:46 | INFO     | churn_platform | Prediction: Churn (confidence: 0.8693)
+2026-04-02 14:46:46 | DEBUG    | churn_platform | POST /api/predict/ — 0.0520s
+2026-04-02 15:02:06 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0033s
+2026-04-02 15:02:06 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0048s
+2026-04-02 15:02:06 | DEBUG    | churn_platform | OPTIONS /api/predict/stats — 0.0058s
+2026-04-02 15:02:06 | DEBUG    | churn_platform | OPTIONS /api/metrics — 0.0060s
+2026-04-02 15:02:06 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 15:02:06 | DEBUG    | churn_platform | GET /api/metrics — 0.0178s
+2026-04-02 15:02:06 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0228s
+2026-04-02 15:02:06 | INFO     | churn_platform | Metrics retrieved successfully
+2026-04-02 15:02:06 | DEBUG    | churn_platform | GET /api/metrics — 0.0125s
+2026-04-02 15:02:06 | DEBUG    | churn_platform | GET /api/predict/stats — 0.0182s
+2026-04-02 15:02:48 | DEBUG    | churn_platform | OPTIONS /api/predict/ — 0.0004s
+2026-04-02 15:02:48 | INFO     | churn_platform | Prediction request received
+2026-04-02 15:02:48 | INFO     | churn_platform | Prediction: Churn (confidence: 0.8693)
+2026-04-02 15:02:48 | DEBUG    | churn_platform | POST /api/predict/ — 0.0391s
